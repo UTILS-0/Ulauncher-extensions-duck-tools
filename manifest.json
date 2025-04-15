@@ -1,0 +1,33 @@
+{
+  "required_api_version": "2",
+  "name": "Duck",
+  "description": "Useful tools for developers",
+  "developer_name": "PauloCod",
+  "icon": "images/duck.png",
+  "options": {
+    "query_debounce": 0.1
+  },
+  "preferences": [
+    {
+      "id": "duck_trigger",
+      "type": "keyword",
+      "name": "Duck",
+      "description": "Main trigger",
+      "default_value": "@"
+    },
+    {
+      "id": "jwt_secret",
+      "type": "input",
+      "name": "Chave secreta JWT",
+      "description": "Chave secreta usada para gerar tokens JWT",
+      "default_value": "duck_secret_key"
+    },
+    {
+      "id": "email_domain",
+      "type": "input",
+      "name": "Domínio para emails",
+      "description": "Domínio padrão para geração de emails de teste",
+      "default_value": "example.com"
+    }
+  ]
+}
